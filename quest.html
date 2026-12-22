@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100d1b"><title>Мини-квест — Даше 22</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="index.html">✦ ДАШЕ 22</a><nav class="links">
+<a href="index.html">Главная</a><a href="about.html">О Даше</a><a href="dota.html">Dota 2</a><a href="music.html">Музыка</a><a href="letter.html">Письмо</a><a class="active" href="quest.html">Квест 🎁</a>
+<a href="game.html">Мини-игра 🎮</a></nav></div></header>
+<main><div class="wrap">
+<section class="hero"><div class="eyebrow">секретная миссия · доступна только имениннице</div><h1>Квест на<br><span>22-й уровень</span></h1><p class="lead">Три маленьких шага — и секретная награда. Здесь нет неправильных ответов, только праздничное настроение.</p></section>
+<section class="card quest-card">
+ <div class="eyebrow">миссия 01 / выбери настроение</div><h2 class="section-title">Какой вайб сегодня?</h2>
+ <div class="choice-grid" id="moodChoices">
+  <button class="choice" data-mood="party" type="button"><span>🥂</span><b>Праздник</b><small>Хочу движ и яркие моменты</small></button>
+  <button class="choice" data-mood="cozy" type="button"><span>🌙</span><b>Уют</b><small>Плед, музыка и спокойствие</small></button>
+  <button class="choice" data-mood="game" type="button"><span>🎮</span><b>Катка</b><small>Победы и идеальная команда</small></button>
+ </div>
+ <p class="quest-result" id="moodResult" aria-live="polite">Выбери вариант, чтобы получить первое послание.</p>
+</section>
+<section class="card quest-card" style="margin-top:18px">
+ <div class="eyebrow">миссия 02 / испытание удачи</div><h2 class="section-title">Поймай бонус</h2><p class="muted">Нажми на кнопку и получи случайный бонус для нового года жизни.</p>
+ <button class="btn" id="bonusButton" type="button">Открыть бонус ✨</button><p class="quest-result" id="bonusResult" aria-live="polite">Бонус пока запечатан.</p>
+</section>
+<section class="card quest-card" style="margin-top:18px">
+ <div class="eyebrow">миссия 03 / финал</div><h2 class="section-title">Открыть подарок</h2><p class="muted">Когда будешь готова, нажми на коробку. Внутри — главный приз этого квеста.</p>
+ <button class="gift-box" id="giftButton" type="button" aria-label="Открыть подарок">🎁</button>
+ <div id="giftResult" class="gift-result" aria-live="polite">Твой подарок ждёт своего часа.</div>
+ <div class="actions"><a class="btn secondary" href="letter.html">Перейти к секретному письму</a><a class="btn secondary" href="index.html">На главную</a></div>
+</section>
+</div></main><footer><div class="wrap">Сделано с теплом и без подписи автора · <span data-year></span></div></footer><script src="script.js"></script></body></html>

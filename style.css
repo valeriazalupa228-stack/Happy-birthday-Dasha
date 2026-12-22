@@ -1,0 +1,48 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+:root{--bg:#100d1b;--panel:#1b1629;--panel2:#241b35;--pink:#ff8db8;--gold:#ffd88a;--text:#fff4f7;--muted:#c9bacd;--line:#ffffff18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#392044 0,transparent 38%),radial-gradient(ellipse at 90% 15%,#2a244b 0,transparent 34%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;min-height:100vh}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#100d1be8;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}.brand{font-weight:800;letter-spacing:.04em;color:var(--pink)}.links{display:flex;gap:8px;flex-wrap:wrap}.links a{padding:10px 13px;border-radius:999px;color:var(--muted);font-size:13px;font-weight:700}.links a:hover,.links a.active{background:#ffffff12;color:white}
+main{padding:62px 0 90px}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}.hero{padding:55px 0 42px;max-width:820px}.hero h1{font:800 clamp(44px,8vw,82px)/.98 'Playfair Display',serif;margin:18px 0}.hero h1 span{color:var(--pink)}.lead{font-size:18px;line-height:1.8;color:var(--muted);max-width:680px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{border:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:999px;background:linear-gradient(135deg,var(--pink),#ffb2a5);color:#281526;font-weight:800;box-shadow:0 10px 35px #ff8db82a}.btn.secondary{background:#ffffff10;color:var(--text);border:1px solid var(--line);box-shadow:none}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin-top:28px}.card{background:linear-gradient(145deg,#241c34ed,#191525ed);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 18px 55px #0002}.card h3{margin:8px 0 10px;font-size:20px}.card p{color:var(--muted);line-height:1.7;margin:0}.span4{grid-column:span 4}.span6{grid-column:span 6}.span8{grid-column:span 8}.span12{grid-column:span 12}.icon{font-size:28px}.section-title{font:700 clamp(30px,5vw,48px)/1.1 'Playfair Display',serif;margin:8px 0 12px}.muted{color:var(--muted);line-height:1.8}.stat{font-size:42px;font-weight:800;color:var(--gold)}.tag{display:inline-block;border:1px solid #ffffff22;background:#ffffff0b;border-radius:999px;padding:7px 11px;color:var(--muted);font-size:12px;margin:5px 4px 0 0}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#a99bad;font-size:13px;text-align:center}
+.reason{cursor:pointer;min-height:145px;transition:.2s}.reason:hover{transform:translateY(-4px);border-color:#ff8db866}.reason .hidden{display:none}.reason.open .hidden{display:block}.reason.open .tease{display:none}
+.progress{height:8px;background:#ffffff15;border-radius:20px;overflow:hidden;margin-top:12px}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--pink),var(--gold));width:100%}
+textarea{width:100%;min-height:120px;border:1px solid var(--line);border-radius:16px;background:#ffffff0b;color:white;padding:15px;font:inherit;resize:vertical}
+.note{border-left:3px solid var(--pink);padding:8px 0 8px 18px;color:var(--muted);line-height:1.8}
+@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column;padding:14px 0}.links{gap:2px}.links a{padding:8px 10px}.span4,.span6,.span8{grid-column:span 12}main{padding-top:35px}.hero{padding-top:28px}}
+
+.quest-card{position:relative;overflow:hidden}.choice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.choice{font:inherit;text-align:left;color:var(--text);cursor:pointer;background:#ffffff08;border:1px solid var(--line);border-radius:18px;padding:18px;transition:.2s}
+.choice span{display:block;font-size:28px;margin-bottom:10px}.choice b{display:block}.choice small{display:block;color:var(--muted);margin-top:6px;line-height:1.5}
+.choice:hover,.choice.selected{border-color:var(--pink);background:#ff8db817;transform:translateY(-3px)}
+.quest-result{margin:22px 0 0;padding:16px;border-radius:16px;background:#ffffff09;color:var(--gold);line-height:1.7;min-height:58px}
+.gift-box{display:block;margin:18px auto 8px;background:transparent;border:0;font-size:86px;cursor:pointer;filter:drop-shadow(0 12px 20px #ff8db844);transition:transform .25s}
+.gift-box:hover{transform:scale(1.12) rotate(-6deg)}.gift-box.opened{animation:giftpop .55s ease}
+.gift-result{text-align:center;font:700 22px 'Playfair Display',serif;color:var(--pink);min-height:38px}
+@keyframes giftpop{0%{transform:scale(.8)}60%{transform:scale(1.25) rotate(8deg)}100%{transform:scale(1)}}
+@media(max-width:760px){.choice-grid{grid-template-columns:1fr}}
+
+.game-shell{overflow:hidden;position:relative}.game-top{display:flex;align-items:center;justify-content:space-between;gap:15px;border-bottom:1px solid var(--line);padding-bottom:18px}
+.hearts{font-size:23px;margin-top:7px;letter-spacing:3px}.game-counter{text-align:right;color:var(--muted);font-size:13px}.game-counter b{display:block;color:var(--gold);font-size:16px;margin-top:5px}
+.game-arena{text-align:center;padding:30px 10px 20px}.arena-icon{font-size:52px;filter:drop-shadow(0 8px 22px #ff8db844)}.arena-status{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-top:12px}
+.game-arena h2{font:700 clamp(25px,4vw,36px) 'Playfair Display',serif;margin:12px 0 8px}.game-arena p{max-width:620px;margin:0 auto}
+.game-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.game-action{font:inherit;color:var(--text);text-align:left;background:#ffffff08;border:1px solid var(--line);border-radius:18px;padding:17px;cursor:pointer;transition:.2s}
+.game-action:hover:not(:disabled){transform:translateY(-3px);border-color:var(--pink);background:#ff8db817}.game-action:disabled{opacity:.45;cursor:not-allowed}
+.game-action span{font-size:26px;display:block;margin-bottom:9px}.game-action b,.game-action small{display:block}.game-action small{color:var(--muted);line-height:1.5;margin-top:5px}
+.game-feedback{min-height:58px;padding:15px 17px;margin:17px 0 0;background:#ffffff09;border-radius:15px;color:var(--gold);line-height:1.65}
+.game-footer{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.game-hint{margin-top:16px;color:var(--muted);line-height:1.7}.game-hint b{color:var(--pink)}
+.game-action.correct{border-color:#8ce6b0;background:#8ce6b015}.game-action.wrong{border-color:#ff8b9c;background:#ff8b9c15}
+@media(max-width:760px){.game-actions{grid-template-columns:1fr}.game-top{align-items:flex-start}.game-footer>*{flex:1}}
+
+/* Floating festive playlist */
+.music-dock{position:fixed;z-index:1000;right:18px;bottom:18px;width:min(360px,calc(100vw - 28px));padding:13px 15px;border:1px solid rgba(226,190,255,.28);border-radius:18px;background:rgba(22,16,36,.95);backdrop-filter:blur(16px);box-shadow:0 12px 40px rgba(0,0,0,.38);color:#fff}
+.music-dock-top{display:flex;align-items:center;gap:11px}.music-dock-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#a76bff,#f18ab8);font-size:22px}
+.music-dock-meta{display:flex;flex:1;min-width:0;flex-direction:column;gap:3px}.music-dock-meta strong{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.music-dock-meta small{font-size:11px;color:#c8b8dc}
+.music-dock button{border:0;color:#fff;cursor:pointer}.music-play{width:38px;height:38px;border-radius:50%;background:#b779ef;font-size:16px}
+.music-dock-controls{display:flex;align-items:center;gap:8px;margin-top:11px}.music-dock-controls>button{width:30px;height:28px;border-radius:9px;background:rgba(255,255,255,.12)}
+.music-auto{display:flex;align-items:center;gap:4px;font-size:11px;color:#d8cce7;white-space:nowrap}.music-auto input{accent-color:#c18aff}
+.music-dock select{min-width:0;flex:1;padding:6px 7px;border:1px solid rgba(255,255,255,.15);border-radius:8px;background:#302342;color:#fff;font-size:11px}
+@media(max-width:520px){.music-dock{right:10px;bottom:10px;width:calc(100vw - 20px)}}
